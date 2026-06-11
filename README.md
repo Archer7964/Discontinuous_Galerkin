@@ -18,6 +18,9 @@ This folder contains simple one-dimensional \(P^1\) Discontinuous Galerkin examp
   \]
   before shock formation. It uses a Rusanov numerical flux, SSP-RK3 time stepping, and prints an \(L^2\) convergence table.
 
+- `Notes.py`
+  Handwritten notes during the learning process of the DG method
+
 ## Run
 
 ```bash
