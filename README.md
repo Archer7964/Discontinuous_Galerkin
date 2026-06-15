@@ -18,14 +18,23 @@ This folder contains simple one-dimensional \(P^1\) Discontinuous Galerkin examp
   \]
   before shock formation. It uses a Rusanov numerical flux, SSP-RK3 time stepping, and prints an \(L^2\) convergence table.
 
-- `Notes.py`
-  Handwritten notes during the learning process of the DG method
+- `burgers_limiter_dg.py`  
+  Solves the inviscid Burgers equation after shock formation using the same \(P^1\)-DG structure plus a minmod slope limiter. It prints basic mass/min/max diagnostics and plots the limited solution.
+
+- `burgers_tvb_dg.py`  
+  Solves the inviscid Burgers equation after shock formation using a TVB-modified minmod slope limiter.
+
+- `burgers_compare_dg.py`  
+  Compares the inviscid Burgers solution after shock formation without a limiter, with a minmod limiter, and with a TVB limiter.
 
 ## Run
 
 ```bash
 python3 linear_dg.py
 python3 burgers_dg.py
+python3 burgers_limiter_dg.py
+python3 burgers_tvb_dg.py
+python3 burgers_compare_dg.py
 ```
 
-Each script prints a convergence table and plots the numerical solution against the exact solution.
+The convergence scripts print error tables. The limiter scripts plot shock-capturing results for Burgers' equation.
